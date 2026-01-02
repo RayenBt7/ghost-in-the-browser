@@ -25,6 +25,7 @@ ghost-in-the-browser/
 ├── automation/               # Java Selenium automation code
 │   ├── BrowserConfig.java    # Browser setup and main execution
 │   ├── LoginBot.java         # Automated login
+│   ├── ProfileBot.java       # Automated Profile Settings
 │   └── SendMessageBot.java   # Automated message sending
 ├── defense/
 │   └── SimpleDetection.js    # Automation detection script
@@ -40,14 +41,13 @@ ghost-in-the-browser/
 
 ### Prerequisites
 
-- Java JDK (version 8 or higher)
-- Node.js (version 14 or higher)
+- Node.js (version 24 )
 - Chrome browser installed
 - Selenium WebDriver JARs (download from [Selenium Downloads](https://www.selenium.dev/downloads/))
 
 ### Steps
 
-1. **Clone or download the project** to your local machine.
+1. **Clone or download the project** to my local machine.
 
 2. **Install Node.js dependencies**:
 
@@ -65,7 +65,7 @@ ghost-in-the-browser/
 
 4. **Download Selenium JARs**:
 
-   - Download `selenium-java-4.x.x.zip` from Selenium downloads.
+   - Download `selenium-java-4.39.0.zip` from Selenium downloads.
    - Extract the JARs (e.g., `selenium-java-4.1.2.jar`, `selenium-chrome-driver-4.1.2.jar`, etc.).
    - Place them in a `lib/` directory or add to your classpath.
 
@@ -80,7 +80,7 @@ ghost-in-the-browser/
    cd server
    node server.js
    ```
-   The server will run on `http://localhost:3000` and serve the website with backend API and SQLite database.
+   The server will run on `http://localhost:3000` and serve the website with backend API and Mango database.
 
 ## Running the Automation
 
@@ -129,3 +129,4 @@ In a real-world scenario, more sophisticated detection (CAPTCHA, behavioral anal
 ## Educational Purpose
 
 This project is for educational purposes to understand web automation risks and defenses. Use responsibly and ethically.
+
