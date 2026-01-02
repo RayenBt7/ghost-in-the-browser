@@ -1,0 +1,15 @@
+# Node
+node_modules/
+.env
+
+# Java
+out/
+target/
+*.class
+
+# IntelliJ
+.idea/
+*.iml
+
+# Selenium
+drivers/chromedriver*
